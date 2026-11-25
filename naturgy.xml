@@ -7,7 +7,23 @@
     <language>es-es</language>
     <ttl>60</ttl>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/rss-naturgy/main/naturgy.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 22 Nov 2026 14:55:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 17:39:32 +0000</lastBuildDate>
+    <item>
+      <title>Expertas defienden avanzar en la transición energética pese a la falta de consenso político en la COP31</title>
+      <link>https://www.naturgy.com/notas-de-prensa/expertas-defienden-avanzar-en-la-transicion-energetica-pese-a-la-falta-de-consenso-politico-en-la-cop31/</link>
+      <guid isPermaLink="true">https://www.naturgy.com/notas-de-prensa/expertas-defienden-avanzar-en-la-transicion-energetica-pese-a-la-falta-de-consenso-politico-en-la-cop31/</guid>
+      <description>Nota de prensa oficial publicada por Naturgy.</description>
+      <source url="https://www.naturgy.com/sala-de-prensa/">Naturgy</source>
+      <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Naturgy pone en marcha su primera instalación de hibridación solar con baterías en España</title>
+      <link>https://www.naturgy.com/notas-de-prensa/naturgy-pone-en-marcha-su-primera-instalacion-de-hibridacion-solar-con-baterias-en-espana/</link>
+      <guid isPermaLink="true">https://www.naturgy.com/notas-de-prensa/naturgy-pone-en-marcha-su-primera-instalacion-de-hibridacion-solar-con-baterias-en-espana/</guid>
+      <description>Nota de prensa oficial publicada por Naturgy.</description>
+      <source url="https://www.naturgy.com/sala-de-prensa/">Naturgy</source>
+      <pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Vithas y Naturgy firman un acuerdo para el suministro de gas verde y avanzar en el uso de energía renovable</title>
       <link>https://www.naturgy.com/notas-de-prensa/vithas-y-naturgy-firman-un-acuerdo-para-el-suministro-de-gas-verde-y-avanzar-en-el-uso-de-energia-renovable/</link>
@@ -79,22 +95,6 @@
       <description>Nota de prensa oficial publicada por Naturgy.</description>
       <source url="https://www.naturgy.com/sala-de-prensa/">Naturgy</source>
       <pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Naturgy reúne a cerca de 1.000 participantes en iniciativas sociales y ambientales durante su Semana del Voluntariado</title>
-      <link>https://www.naturgy.com/notas-de-prensa/naturgy-reune-a-cerca-de-1-000-participantes-en-iniciativas-sociales-y-ambientales-durante-su-semana-del-voluntariado/</link>
-      <guid isPermaLink="true">https://www.naturgy.com/notas-de-prensa/naturgy-reune-a-cerca-de-1-000-participantes-en-iniciativas-sociales-y-ambientales-durante-su-semana-del-voluntariado/</guid>
-      <description>Nota de prensa oficial publicada por Naturgy.</description>
-      <source url="https://www.naturgy.com/sala-de-prensa/">Naturgy</source>
-      <pubDate>Fri, 23 Oct 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Naturgy lanza su nueva app para acompañar a las personas en su relación con la energía</title>
-      <link>https://www.naturgy.com/notas-de-prensa/naturgy-lanza-su-nueva-app-para-acompanar-a-las-personas-en-su-relacion-con-la-energia/</link>
-      <guid isPermaLink="true">https://www.naturgy.com/notas-de-prensa/naturgy-lanza-su-nueva-app-para-acompanar-a-las-personas-en-su-relacion-con-la-energia/</guid>
-      <description>Nota de prensa oficial publicada por Naturgy.</description>
-      <source url="https://www.naturgy.com/sala-de-prensa/">Naturgy</source>
-      <pubDate>Thu, 22 Oct 2026 08:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
