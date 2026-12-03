@@ -7,7 +7,15 @@
     <language>es-es</language>
     <ttl>60</ttl>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/rss-naturgy/main/naturgy.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 15:53:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:20:56 +0000</lastBuildDate>
+    <item>
+      <title>Fundación Naturgy convoca una nueva edición de los premios que reconocen los mejores proyectos sociales vinculados a la energía</title>
+      <link>https://www.naturgy.com/notas-de-prensa/fundacion-naturgy-convoca-una-nueva-edicion-de-los-premios-que-reconocen-los-mejores-proyectos-sociales-vinculados-a-la-energia/</link>
+      <guid isPermaLink="true">https://www.naturgy.com/notas-de-prensa/fundacion-naturgy-convoca-una-nueva-edicion-de-los-premios-que-reconocen-los-mejores-proyectos-sociales-vinculados-a-la-energia/</guid>
+      <description>Nota de prensa oficial publicada por Naturgy.</description>
+      <source url="https://www.naturgy.com/sala-de-prensa/">Naturgy</source>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Expertas defienden avanzar en la transición energética pese a la falta de consenso político en la COP31</title>
       <link>https://www.naturgy.com/notas-de-prensa/expertas-defienden-avanzar-en-la-transicion-energetica-pese-a-la-falta-de-consenso-politico-en-la-cop31/</link>
@@ -87,14 +95,6 @@
       <description>Nota de prensa oficial publicada por Naturgy.</description>
       <source url="https://www.naturgy.com/sala-de-prensa/">Naturgy</source>
       <pubDate>Thu, 29 Oct 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>UFD invierte 1,9 millones de euros en la renovación de la línea de alta tensión entre Pontesampaio y Cangas</title>
-      <link>https://www.naturgy.com/notas-de-prensa/ufd-invierte-19-millones-de-euros-en-la-renovacion-de-la-linea-de-alta-tension-entre-pontesampaio-y-cangas/</link>
-      <guid isPermaLink="true">https://www.naturgy.com/notas-de-prensa/ufd-invierte-19-millones-de-euros-en-la-renovacion-de-la-linea-de-alta-tension-entre-pontesampaio-y-cangas/</guid>
-      <description>Nota de prensa oficial publicada por Naturgy.</description>
-      <source url="https://www.naturgy.com/sala-de-prensa/">Naturgy</source>
-      <pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
