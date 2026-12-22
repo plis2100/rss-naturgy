@@ -7,7 +7,15 @@
     <language>es-es</language>
     <ttl>60</ttl>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/rss-naturgy/main/naturgy.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 16:19:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:40:02 +0000</lastBuildDate>
+    <item>
+      <title>Fundación Naturgy y Cáritas refuerzan su alianza contra la pobreza energética, que ya ha beneficiado a más de 90.000 personas</title>
+      <link>https://www.naturgy.com/notas-de-prensa/fundacion-naturgy-y-caritas-refuerzan-su-alianza-contra-la-pobreza-energetica-que-ya-ha-beneficiado-a-mas-de-90-000-personas/</link>
+      <guid isPermaLink="true">https://www.naturgy.com/notas-de-prensa/fundacion-naturgy-y-caritas-refuerzan-su-alianza-contra-la-pobreza-energetica-que-ya-ha-beneficiado-a-mas-de-90-000-personas/</guid>
+      <description>Nota de prensa oficial publicada por Naturgy.</description>
+      <source url="https://www.naturgy.com/sala-de-prensa/">Naturgy</source>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>UFD finaliza la reforma integral de la subestación eléctrica de Barbaña, en Ourense, tras invertir cerca de 4 millones de euros</title>
       <link>https://www.naturgy.com/notas-de-prensa/ufd-finaliza-la-reforma-integral-de-la-subestacion-electrica-de-barbana-en-ourense-tras-invertir-cerca-de-4-millones-de-euros/</link>
@@ -87,14 +95,6 @@
       <description>Nota de prensa oficial publicada por Naturgy.</description>
       <source url="https://www.naturgy.com/sala-de-prensa/">Naturgy</source>
       <pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Naturgy renueva el Sello Empresa Solidaria por su contribución a la financiación de proyectos sociales</title>
-      <link>https://www.naturgy.com/notas-de-prensa/naturgy-renueva-el-sello-empresa-solidaria-por-su-contribucion-a-la-financiacion-de-proyectos-sociales/</link>
-      <guid isPermaLink="true">https://www.naturgy.com/notas-de-prensa/naturgy-renueva-el-sello-empresa-solidaria-por-su-contribucion-a-la-financiacion-de-proyectos-sociales/</guid>
-      <description>Nota de prensa oficial publicada por Naturgy.</description>
-      <source url="https://www.naturgy.com/sala-de-prensa/">Naturgy</source>
-      <pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
